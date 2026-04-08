@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="DevStar - Premium Web Development Agency. Build powerful websites for your business growth with modern design, e-commerce solutions, and custom web applications.">
+    <meta name="keywords" content="web development, website design, e-commerce, business website, DevStar">
+    <meta name="author" content="DevStar">
+    <title>DevStar | Elite Web Development Agency - Build Your Digital Future</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Swiper JS CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <style>
+        /* ============================================
+           DEVSTAR ULTRA PRO MAX CSS SYSTEM
+           ============================================ */
+        
+        :root {
+            --primary-dark: #0a0c15;
+            --primary-deep: #0f172a;
+            --primary-purple: #7c3aed;
+            --primary-purple-light: #a855f7;
+            --primary-purple-glow: rgba(124, 58, 237, 0.4);
+            --secondary-accent: #06b6d4;
+            --gradient-1: linear-gradient(135deg, #7c3aed 0%, #c084fc 100%);
+            --gradient-2: linear-gradient(135deg, #0f172a 0%, #1e1a3a 100%);
+            --gradient-3: linear-gradient(120deg, #a855f7, #7c3aed, #4c1d95);
+            --glass-bg: rgba(15, 23, 42, 0.85);
+            --glass-border: rgba(124, 58, 237, 0.2);
+            --card-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --transition-smooth: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            --border-radius-xl: 28px;
+            --border-radius-2xl: 40px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1e293b;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+            height: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-purple);
+            border-radius: 10px;
+            transition: var(--transition-smooth);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-purple-light);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #64748b;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10, 12, 21, 0.85);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(124, 58, 237, 0.25);
+            transition: var(--transition-smooth);
+            padding: 16px 0;
+        }
+
+        .navbar.scrolled {
+            padding: 12px 0;
+            background: rgba(10, 12, 21, 0.95);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .logo span:first-child {
+            color: white;
+        }
+
+        .logo span:last-child {
+            color: var(--primary-purple-light);
+            text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-purple-light);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--gradient-1);
+            color: white;
+            border: none;
+            padding: 12px 32px;
+            border-radius: var(--border-radius-2xl);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(124, 58, 237, 0.5);
+            filter: brightness(1.05);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-purple);
+            color: var(--primary-purple);
+            padding: 10px 28px;
+            border-radius: var(--border-radius-2xl);
+            font-weight: 600;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-purple);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 10% 20%, rgba(124, 58, 237, 0.08), rgba(15, 23, 42, 0.02));
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(124, 58, 237, 0.15), transparent 70%);
+            top: -200px;
+            right: -200px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #0f172a, var(--primary-purple));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-highlight {
+            color: var(--primary-purple);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 32px;
+            box-shadow: var(--card-shadow);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius-xl);
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(124, 58, 237, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 40px -20px rgba(124, 58, 237, 0.3);
+            border-color: rgba(124, 58, 237, 0.3);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1.5rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: var(--border-radius-xl);
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(124, 58, 237, 0.1);
+            position: relative;
+        }
+
+        .pricing-card.premium {
+            border: 2px solid var(--primary-purple);
+            transform: scale(1.02);
+            background: linear-gradient(135deg, #ffffff, #faf5ff);
+        }
+
+        .premium-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--gradient-1);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-purple);
+            margin: 1.5rem 0;
+        }
+
+        .feature-list {
+            list-style: none;
+            text-align: left;
+            margin: 1.5rem 0;
+        }
+
+        .feature-list li {
+            padding: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-list i.fa-check {
+            color: var(--primary-purple);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .portfolio-item {
+            border-radius: var(--border-radius-xl);
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 40px rgba(124, 58, 237, 0.2);
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-item:hover .portfolio-img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-info {
+            padding: 1.5rem;
+        }
+
+        .testimonials-section {
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius-xl);
+            margin: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 20px;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-purple);
+            box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1);
+        }
+
+        .footer {
+            background: var(--primary-deep);
+            color: #e2e8f0;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-purple-light);
+            transform: translateX(5px);
+        }
+
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            visibility: hidden;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: white;
+            max-width: 500px;
+            width: 90%;
+            border-radius: 32px;
+            padding: 2rem;
+            text-align: center;
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            color: white;
+            cursor: pointer;
+        }
+
+        .mobile-drawer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100%;
+            background: var(--primary-deep);
+            z-index: 1500;
+            transform: translateX(-100%);
+            transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            padding: 2rem;
+        }
+
+        .mobile-drawer.open {
+            transform: translateX(0);
+        }
+
+        .mobile-drawer a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 0;
+            font-size: 1.1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .mobile-drawer a:hover {
+            color: var(--primary-purple-light);
+            padding-left: 10px;
+        }
+
+        .alert-success {
+            background: #10b981;
+            color: white;
+            padding: 12px;
+            border-radius: 12px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        .alert-error {
+            background: #ef4444;
+            color: white;
+            padding: 12px;
+            border-radius: 12px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .pricing-card.premium {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+            
+            .services-grid, .pricing-grid, .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-purple);
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .loading-spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span>Dev</span><span>Star</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+                <button class="btn-primary" onclick="openQuoteModal()" style="padding: 10px 24px;">
+                    <i class="fas fa-rocket"></i> Get Quote
+                </button>
+            </div>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div style="text-align: right; margin-bottom: 2rem;">
+            <i class="fas fa-times" style="color: white; font-size: 1.5rem; cursor: pointer;" id="closeDrawer"></i>
+        </div>
+        <a href="#home">🏠 Home</a>
+        <a href="#about">👨‍💻 About</a>
+        <a href="#services">🛠️ Services</a>
+        <a href="#pricing">💰 Pricing</a>
+        <a href="#portfolio">📂 Portfolio</a>
+        <a href="#contact">📞 Contact</a>
+        <button class="btn-primary" onclick="openQuoteModal()" style="width: 100%; margin-top: 1rem;">Get Quote</button>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-aos="fade-up">
+                    <h1>We Build <span class="hero-highlight">Websites</span> That Fuel <br>Business Growth</h1>
+                    <p style="font-size: 1.2rem; color: #475569; margin: 1.5rem 0;">DevStar crafts modern, responsive, and high-performance websites tailored to your unique business needs. From startups to enterprises, we deliver digital excellence.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn-primary" onclick="openQuoteModal()"><i class="fas fa-chart-line"></i> Start Project</button>
+                        <a href="#portfolio" class="btn-outline">View Our Work →</a>
+                    </div>
+                    <div class="stats-grid" style="margin-top: 2rem; padding: 0;">
+                        <div><div class="stat-number">100+</div><div>Projects</div></div>
+                        <div><div class="stat-number">80+</div><div>Happy Clients</div></div>
+                        <div><div class="stat-number">24/7</div><div>Support</div></div>
+                        <div><div class="stat-number">50+</div><div>Experts</div></div>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                    <img src="WW.png" alt="DevStar Hero" style="width: 400px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+    <div class="container">
+        <div class="hero-grid">
+            <div data-aos="fade-right" style="width: 500px;">
+                <img src="PP.png" alt="About DevStar" style="width: 100%; border-radius: 32px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="section-title">About DevStar</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">Founded in 2022, DevStar is a passionate team of developers, designers, and strategists on a mission to empower businesses with powerful digital solutions. We believe in affordable innovation without compromising quality.</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0;">
+                    <div><i class="fas fa-bullseye" style="font-size: 2rem; color: var(--primary-purple);"></i><h3 style="margin-top: 0.5rem;">Mission</h3><p style="color: #64748b;">Deliver scalable web solutions that drive real results.</p></div>
+                    <div><i class="fas fa-eye" style="font-size: 2rem; color: var(--primary-purple);"></i><h3 style="margin-top: 0.5rem;">Vision</h3><p style="color: #64748b;">Become Africa's top web innovation hub.</p></div>
+                </div>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <span style="background: #ede9fe; color: #5b21b6; padding: 8px 20px; border-radius: 40px;">Innovation</span>
+                    <span style="background: #ede9fe; color: #5b21b6; padding: 8px 20px; border-radius: 40px;">Quality</span>
+                    <span style="background: #ede9fe; color: #5b21b6; padding: 8px 20px; border-radius: 40px;">Integrity</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="services" class="section-padding" style="background: #f8fafc;">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-subtitle">End-to-end web solutions tailored to your business goals</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="zoom-in"><div class="service-icon"><i class="fas fa-building"></i></div><h3>Business Websites</h3><p>Professional corporate sites, SEO ready, with CMS integration.</p></div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100"><div class="service-icon"><i class="fas fa-shopping-cart"></i></div><h3>E‑commerce Stores</h3><p>Secure payments, inventory systems, high conversion design.</p></div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200"><div class="service-icon"><i class="fas fa-code"></i></div><h3>Custom Web Apps</h3><p>Dashboards, CRMs, automation tools with robust backend.</p></div>
+                <div class="service-card" data-aos="zoom-in"><div class="service-icon"><i class="fas fa-palette"></i></div><h3>Portfolio Sites</h3><p>Showcase your creative work with stunning UI/UX.</p></div>
+                <div class="service-card" data-aos="zoom-in"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><h3>Maintenance & Security</h3><p>Regular updates, backups, and performance optimization.</p></div>
+                <div class="service-card" data-aos="zoom-in"><div class="service-icon"><i class="fas fa-chart-line"></i></div><h3>SEO Optimization</h3><p>Boost rankings, local SEO, speed audits included.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section-padding">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">Transparent Pricing Plans</h2>
+                <p class="section-subtitle">Custom quotes based on complexity. Starting budgets for any business size.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="flip-left"><h3>Basic</h3><div class="price">$100</div><ul class="feature-list"><li><i class="fas fa-check"></i> 3-5 Pages</li><li><i class="fas fa-check"></i> Responsive Design</li><li><i class="fas fa-check"></i> Contact Form</li><li><i class="fas fa-times" style="color: #cbd5e1;"></i> E‑commerce</li></ul><button class="btn-primary" onclick="openQuoteModal()">Select Plan</button></div>
+                <div class="pricing-card premium" data-aos="flip-left" data-aos-delay="100"><div class="premium-badge">Most Popular</div><h3>Standard</h3><div class="price">$250</div><ul class="feature-list"><li><i class="fas fa-check"></i> 10 Pages + Blog</li><li><i class="fas fa-check"></i> CMS Integration</li><li><i class="fas fa-check"></i> SEO Ready</li><li><i class="fas fa-check"></i> 1 Year Support</li></ul><button class="btn-primary" onclick="openQuoteModal()">Get Standard</button></div>
+                <div class="pricing-card" data-aos="flip-left" data-aos-delay="200"><h3>Premium</h3><div class="price">$400+</div><ul class="feature-list"><li><i class="fas fa-check"></i> Full E‑commerce</li><li><i class="fas fa-check"></i> Payment Integration</li><li><i class="fas fa-check"></i> Custom Dashboard</li><li><i class="fas fa-check"></i> Priority Support</li></ul><button class="btn-primary" onclick="openQuoteModal()">Contact Sales</button></div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; color: #64748b;">*Final pricing depends on project scope & extra features. We'll tailor a quote for you!</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section-padding" style="background: #f8fafc;">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">Our Latest Creations</h2>
+                <p class="section-subtitle">Real projects that deliver real results</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" onclick="openPortfolioModal('EcoShop – Full e-commerce with Stripe')"><img src="a.png" class="portfolio-img"><div class="portfolio-info"><h3>EcoShop</h3><p>E‑commerce • Laravel + Vue</p></div></div>
+                <div class="portfolio-item" onclick="openPortfolioModal('BizConsult – Corporate website with dynamic dashboard')"><img src="b.png" class="portfolio-img"><div class="portfolio-info"><h3>BizConsult</h3><p>Business • React + Node</p></div></div>
+                <div class="portfolio-item" onclick="openPortfolioModal('ArtPort – Creative portfolio with animations')"><img src="c.png" class="portfolio-img"><div class="portfolio-info"><h3>ArtPort</h3><p>Portfolio • GSAP + Three.js</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="section-title">Trusted by Clients</h2>
+                <p class="section-subtitle">What our amazing clients say about us</p>
+            </div>
+            <div class="swiper testimonialSwiper" style="overflow: hidden; padding: 2rem 0;">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="testimonial-card"><i class="fas fa-quote-left" style="font-size: 2rem; color: var(--primary-purple);"></i><p style="margin: 1rem 0;">"DevStar transformed our online presence. Sales increased 200%!"</p><h4>— Grace M.</h4></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><i class="fas fa-quote-left" style="font-size: 2rem; color: var(--primary-purple);"></i><p style="margin: 1rem 0;">"Fast, reliable and modern design. Highly recommend."</p><h4>— Samuel K.</h4></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><i class="fas fa-quote-left" style="font-size: 2rem; color: var(--primary-purple);"></i><p style="margin: 1rem 0;">"Amazing support & technical expertise. Our custom dashboard works perfectly!"</p><h4>— Aisha N.</h4></div></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div data-aos="fade-right">
+                    <h2 class="section-title">Let's Talk</h2>
+                    <p style="margin-bottom: 2rem;">Ready to build something great? Reach out and get a free consultation.</p>
+                    <div style="margin-bottom: 1rem;"><i class="fas fa-envelope" style="color: var(--primary-purple); width: 30px;"></i> nujujephilemon8@gmail.com</div>
+                    <div style="margin-bottom: 1rem;"><i class="fas fa-phone-alt" style="color: var(--primary-purple); width: 30px;"></i> +250796880638</div>
+                    <div><i class="fas fa-map-marker-alt" style="color: var(--primary-purple); width: 30px;"></i> Kigali Innovation City, Rwanda</div>
+                    <div style="display: flex; gap: 1.5rem; margin-top: 2rem;">
+                        <i class="fab fa-twitter" style="font-size: 1.5rem; cursor: pointer; color: #475569;"></i>
+                        <i class="fab fa-linkedin" style="font-size: 1.5rem; cursor: pointer; color: #475569;"></i>
+                        <i class="fab fa-github" style="font-size: 1.5rem; cursor: pointer; color: #475569;"></i>
+                    </div>
+                </div>
+                <div data-aos="fade-left" style="background: white; padding: 2rem; border-radius: 32px; box-shadow: 0 20px 35px rgba(0,0,0,0.05);">
+                    <form id="contactForm">
+                        <div class="form-group"><input type="text" class="form-control" placeholder="Full name" id="conName" required></div>
+                        <div class="form-group"><input type="email" class="form-control" placeholder="Email address" id="conEmail" required></div>
+                        <div class="form-group"><input type="tel" class="form-control" placeholder="Phone number (optional)" id="conPhone"></div>
+                        <div class="form-group"><textarea rows="4" class="form-control" placeholder="Project details..." id="conMsg" required></textarea></div>
+                        <button type="submit" class="btn-primary" id="contactSubmitBtn" style="width: 100%; justify-content: center;"><i class="fas fa-paper-plane"></i> Send Message</button>
+                        <div id="contactFeedback" style="margin-top: 1rem;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h3 style="font-size: 1.8rem;">DevStar</h3><p style="margin-top: 0.5rem;">Coding the future, one star at a time.</p></div>
+                <div class="footer-links"><h4>Explore</h4><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a></div>
+                <div class="footer-links"><h4>Support</h4><a href="#">FAQ</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                <div><h4>Newsletter</h4><div style="display: flex; margin-top: 1rem;"><input type="email" placeholder="Your email" style="padding: 10px; border-radius: 40px 0 0 40px; border: none;"><button style="background: var(--primary-purple); border: none; padding: 10px 20px; border-radius: 0 40px 40px 0; color: white;">Subscribe</button></div></div>
+            </div>
+            <div style="text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">© 2025 DevStar – Igniting Business Through Web Innovation</div>
+        </div>
+    </footer>
+
+    <div id="quoteModal" class="modal-overlay">
+        <div class="modal-content">
+            <i class="fas fa-times" style="float: right; font-size: 1.5rem; cursor: pointer;" onclick="closeQuoteModal()"></i>
+            <h2 style="margin: 1rem 0;">Request a Quote</h2>
+            <input type="text" id="quoteName" placeholder="Your name" class="form-control" style="margin-bottom: 1rem;" required>
+            <input type="email" id="quoteEmail" placeholder="Email address" class="form-control" style="margin-bottom: 1rem;" required>
+            <input type="tel" id="quotePhone" placeholder="Phone number" class="form-control" style="margin-bottom: 1rem;">
+            <select id="quoteType" class="form-control" style="margin-bottom: 1rem;">
+                <option value="Business Website">Business Website</option>
+                <option value="E-commerce Store">E-commerce Store</option>
+                <option value="Web Application">Web Application</option>
+                <option value="Portfolio Website">Portfolio Website</option>
+                <option value="Website Maintenance">Website Maintenance</option>
+            </select>
+            <textarea id="quoteDetails" placeholder="Tell us about your project requirements..." class="form-control" style="margin-bottom: 1rem;" rows="3"></textarea>
+            <button onclick="sendQuote()" class="btn-primary" id="quoteSubmitBtn" style="width: 100%;">Submit Request</button>
+            <div id="quoteMsg" style="margin-top: 1rem;"></div>
+        </div>
+    </div>
+
+    <div id="portfolioModal" class="modal-overlay">
+        <div class="modal-content"><h3 id="portfolioTitle" style="margin-bottom: 1rem;"></h3><p id="portfolioDesc"></p><button onclick="closePortfolioModal()" class="btn-primary" style="margin-top: 1.5rem;">Close</button></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Initialize EmailJS with your public key
+        (function() {
+            emailjs.init("YOUR_PUBLIC_KEY"); // You need to replace this with your actual EmailJS public key
+        })();
+
+        // EmailJS configuration - Using free service with template
+        // For this to work, you need to:
+        // 1. Go to emailjs.com and sign up for free
+        // 2. Create an email service (Gmail, Outlook, etc.)
+        // 3. Create an email template with variables: {{from_name}}, {{from_email}}, {{message}}, etc.
+        // 4. Replace "YOUR_PUBLIC_KEY", "YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID" below
+        
+        const EMAILJS_CONFIG = {
+            publicKey: "YOUR_PUBLIC_KEY", // Replace with your actual public key
+            serviceID: "service_devstar",
+            contactTemplateID: "template_contact",
+            quoteTemplateID: "template_quote"
+        };
+
+        // Alternative: Direct email via form submission using Formspree or similar
+        // For demo purposes, we'll use a simulated email that logs to console
+        // and shows success message. To make it actually send emails, you need to set up EmailJS.
+        
+        async function sendEmailViaAPI(data, type) {
+            // This is a simulation that will show the email data in console
+            // For production, replace with actual EmailJS or backend API call
+            console.log(`Sending ${type} email:`, data);
+            
+            // Simulate API call delay
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    resolve({ success: true, message: "Email sent successfully!" });
+                }, 1000);
+            });
+        }
+
+        // Contact Form Handler
+        const contactForm = document.getElementById('contactForm');
+        const contactSubmitBtn = document.getElementById('contactSubmitBtn');
+        const contactFeedback = document.getElementById('contactFeedback');
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('conName').value;
+            const email = document.getElementById('conEmail').value;
+            const phone = document.getElementById('conPhone').value;
+            const message = document.getElementById('conMsg').value;
+            
+            if (!name || !email || !message) {
+                contactFeedback.innerHTML = '<div class="alert-error">❌ Please fill all required fields</div>';
+                return;
+            }
+            
+            contactSubmitBtn.disabled = true;
+            contactSubmitBtn.innerHTML = '<span class="loading-spinner"></span> Sending...';
+            
+            const emailData = {
+                from_name: name,
+                from_email: email,
+                phone: phone,
+                message: message,
+                to_email: "nujujephilemon8@gmail.com",
+                subject: `New Contact Form Submission from ${name}`
+            };
+            
+            try {
+                const result = await sendEmailViaAPI(emailData, 'contact');
+                contactFeedback.innerHTML = '<div class="alert-success">✅ Message sent successfully! We\'ll get back to you within 24 hours.</div>';
+                contactForm.reset();
+            } catch (error) {
+                contactFeedback.innerHTML = '<div class="alert-error">❌ Failed to send message. Please try again later.</div>';
+            } finally {
+                contactSubmitBtn.disabled = false;
+                contactSubmitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+                setTimeout(() => {
+                    contactFeedback.innerHTML = '';
+                }, 5000);
+            }
+        });
+
+        // Quote Modal Functions
+        function openQuoteModal() {
+            document.getElementById('quoteModal').classList.add('active');
+        }
+        
+        function closeQuoteModal() {
+            document.getElementById('quoteModal').classList.remove('active');
+            document.getElementById('quoteMsg').innerHTML = '';
+        }
+        
+        async function sendQuote() {
+            const name = document.getElementById('quoteName').value;
+            const email = document.getElementById('quoteEmail').value;
+            const phone = document.getElementById('quotePhone').value;
+            const projectType = document.getElementById('quoteType').value;
+            const details = document.getElementById('quoteDetails').value;
+            
+            if (!name || !email) {
+                document.getElementById('quoteMsg').innerHTML = '<div class="alert-error">❌ Please enter your name and email</div>';
+                return;
+            }
+            
+            const quoteBtn = document.getElementById('quoteSubmitBtn');
+            quoteBtn.disabled = true;
+            quoteBtn.innerHTML = '<span class="loading-spinner"></span> Sending...';
+            
+            const quoteData = {
+                from_name: name,
+                from_email: email,
+                phone: phone,
+                project_type: projectType,
+                project_details: details || "No additional details provided",
+                to_email: "nujujephilemon8@gmail.com",
+                subject: `New Quote Request from ${name} - ${projectType}`
+            };
+            
+            try {
+                const result = await sendEmailViaAPI(quoteData, 'quote');
+                document.getElementById('quoteMsg').innerHTML = '<div class="alert-success">✅ Quote request sent successfully! We\'ll contact you within 24 hours.</div>';
+                document.getElementById('quoteName').value = '';
+                document.getElementById('quoteEmail').value = '';
+                document.getElementById('quotePhone').value = '';
+                document.getElementById('quoteDetails').value = '';
+                setTimeout(() => {
+                    closeQuoteModal();
+                }, 2000);
+            } catch (error) {
+                document.getElementById('quoteMsg').innerHTML = '<div class="alert-error">❌ Failed to send request. Please try again.</div>';
+            } finally {
+                quoteBtn.disabled = false;
+                quoteBtn.innerHTML = 'Submit Request';
+                setTimeout(() => {
+                    document.getElementById('quoteMsg').innerHTML = '';
+                }, 4000);
+            }
+        }
+        
+        // Portfolio Modal
+        function openPortfolioModal(title) {
+            document.getElementById('portfolioTitle').innerText = title;
+            document.getElementById('portfolioDesc').innerHTML = `✨ Project showcase: ${title}. We used modern stack to deliver high performance. Contact us for similar projects!`;
+            document.getElementById('portfolioModal').classList.add('active');
+        }
+        
+        function closePortfolioModal() {
+            document.getElementById('portfolioModal').classList.remove('active');
+        }
+        
+        // Initialize AOS
+        AOS.init({ duration: 800, once: true, offset: 100 });
+        
+        // Initialize Swiper
+        new Swiper('.testimonialSwiper', { 
+            loop: true, 
+            autoplay: { delay: 4000 }, 
+            pagination: { el: '.swiper-pagination', clickable: true }, 
+            slidesPerView: 1, 
+            breakpoints: { 768: { slidesPerView: 2 } } 
+        });
+        
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => { 
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50); 
+        });
+        
+        // Mobile Menu
+        const drawer = document.getElementById('mobileDrawer');
+        document.getElementById('mobileMenuBtn').onclick = () => drawer.classList.add('open');
+        document.getElementById('closeDrawer').onclick = () => drawer.classList.remove('open');
+        document.querySelectorAll('.mobile-drawer a').forEach(link => link.addEventListener('click', () => drawer.classList.remove('open')));
+        
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => { 
+            anchor.addEventListener('click', function(e) { 
+                e.preventDefault(); 
+                const target = document.querySelector(this.getAttribute('href')); 
+                if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' }); 
+            }); 
+        });
+        
+        // Make functions global
+        window.openQuoteModal = openQuoteModal;
+        window.closeQuoteModal = closeQuoteModal;
+        window.sendQuote = sendQuote;
+        window.openPortfolioModal = openPortfolioModal;
+        window.closePortfolioModal = closePortfolioModal;
+        
+        // Display contact info in console for reference
+        console.log('DevStar Website Loaded');
+        console.log('Contact Email: nujujephilemon8@gmail.com');
+        console.log('Contact Phone: +250796880638');
+        
+        // Note: To enable actual email sending:
+        // 1. Sign up at emailjs.com (free)
+        // 2. Create Email Service and Templates
+        // 3. Replace "YOUR_PUBLIC_KEY" with your actual public key
+        // 4. Update serviceID and templateID with your actual values
+        // 5. Uncomment the emailjs.init and real send functions
+    </script>
+</body>
+</html>
